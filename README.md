@@ -27,6 +27,7 @@ SaludDigital_2026/
 │   └── job_jenkins3.png
 │   └── job_jenkins4.png
 │   └── job_jenkins5.png
+│   └── job_jenkins6.png
 │
 ├── git/
 │   └── 1er_commit.png
@@ -35,6 +36,8 @@ SaludDigital_2026/
 │   └── 4to_commit.png
 │   └── 5to_commit.png
 │   └── 6to_commit.png
+│   └── Implementación del main.png
+│   └── Visualización de Datos y conclusiones.png
 │
 ├── scripts/
 │   └── 1_Crear_Carpetas.ipynb
