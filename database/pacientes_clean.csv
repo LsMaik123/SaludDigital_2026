@@ -1,5 +1,5 @@
 id_paciente,nombre,edad,sexo,distrito,servicio,fecha_atencion,monto
-P000001,Miguel Muñoz,46,No Especificado,Miraflores,Ginecología,2023-11-20,379.27
+P000001,Lucía Mendoza,46,No Especificado,Miraflores,Ginecología,2023-11-20,379.27
 P000002,Pedro Castillo,44,No Especificado,Miraflores,Medicina General,2023-10-09,423.78
 P000003,Elena Rojas,49,F,Surco,Medicina General,2024-03-19,423.78
 P000004,Luis Pérez,46,F,Surco,Medicina General,2024-10-10,589.6
