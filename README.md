@@ -46,13 +46,6 @@ SaludDigital_2026/
 │
 ├── README.md
 ```
-## 👨‍🏫 Autor
-
-```bash
-Proyecto desarrollado aplicando conceptos de Big Data, Vs Code, Python, MongoDB y Jenkins.
-Jaime Llanos Bardales
-Fecha: 14.12.2026
-```
 
 # 🧱 Estructura de Datos Simulada
 Archivo: pacientes.csv
@@ -82,3 +75,46 @@ Usar matplotlib y pandas para mostrar:
 2.	Gráfico circular: distribución por sexo.
 3.	Histograma: distribución de edades.
 4.	Reporte tabular: promedio de montos por distrito.
+
+---
+
+## 📊 Resultados Visuales
+
+### 1. Número de Pacientes Atendidos por Servicio
+![Pacientes atendidos por servicio](reports/pacientes_atendidos_por_servicio.png)
+
+### 2. Distribución de Pacientes por Sexo
+![Distribución por sexo](reports/distribución_por_sexo.png)
+
+### 3. Distribución de Edades de los Pacientes
+![Distribución de edades](reports/distribución_de_edades.png)
+
+### 4. Promedio de Montos por Distrito (Gráfico y Reporte Tabular)
+![Promedio de montos por distrito](reports/promedio_de_montos_por_distrito.png)
+
+| Distrito | Total Pacientes | Monto Promedio (S/) | Monto Total (S/) | 
+| :--- | :---: | :---: | :---: |
+| Lince | 10997 | 424.99 | 4673599.26 |
+| La Molina | 11015 | 424.76 | 4678710.96 |
+| Trujillo | 11290 | 424.75 | 4795425.21 |
+| San Isidro | 11086 | 423.48 | 4694741.58 |
+| Miraflores | 33395 | 423.46 | 14141331.97 |
+| Cajamarca | 11111 | 423.24 | 4702581.33 |
+| Surco | 11106 | 422.45 | 4691765.32 |
+
+---
+
+## 💡 Conclusiones
+* **Calidad de datos (ETL):** La etapa de transformación permitió depurar registros duplicados, estandarizar fechas heterogéneas al formato ISO (`YYYY-MM-DD`) e imputar valores faltantes (`NA`), garantizando integridad referencial y consistencia de tipos (`int` para edad y `float` para montos) antes de la carga en MongoDB.
+* **Demanda de servicios médicos:** *Medicina General* concentra la mayor cantidad de atenciones tras la imputación de registros sin especialidad definida, seguida de manera equilibrada por especialidades de alta rotación como *Odontología*, *Pediatría* y *Cardiología*, lo que permite priorizar la asignación de turnos y recursos clínicos.
+* **Perfil demográfico:** La distribución por sexo muestra una participación equilibrada entre pacientes femeninos y masculinos (junto con el segmento registrado como *No Especificado*), mientras que el histograma de edades evidencia una cobertura homogénea desde pacientes pediátricos hasta adultos mayores (1 a 90 años).
+* **Comportamiento financiero por distrito:** El gasto promedio por atención se mantiene estable alrededor de los **S/ 425.00** en todas las sedes analizadas, destacando *Miraflores* en volumen total de atenciones debido a la consolidación de registros sin distrito asignado.
+* **Integración DevOps / Big Data:** La combinación de Python, MongoDB, GitHub y Jenkins permitió automatizar el flujo completo de datos y validar cada entrega mediante ejecuciones continuas (*builds*) reproducibles.
+
+---
+```bash
+## 👨‍💻 Autor
+* **Miguel Ángel Muñoz Chugden**
+* Curso: Tópicos Especiales en Inteligencia de Negocios – UNC
+* Fecha: 14.12.2026
+```
